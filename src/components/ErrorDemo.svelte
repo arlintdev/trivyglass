@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { toastStore } from '$lib/stores/toastStore';
+	import { toastStore } from '#lib/stores/toastStore.ts';
 
 	async function simulateClusterError() {
 		try {

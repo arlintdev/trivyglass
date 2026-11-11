@@ -1,6 +1,6 @@
 import { json } from '@sveltejs/kit';
-import { listClusters, saveCluster, getCurrentClusterName } from '$lib/kubeUtil';
-import { handleConnectionError } from '$lib/errorHandler';
+import { listClusters, saveCluster, getCurrentClusterName } from '#lib/kubeUtil.ts';
+import { handleConnectionError } from '#lib/errorHandler.ts';
 
 export async function GET() {
 	try {

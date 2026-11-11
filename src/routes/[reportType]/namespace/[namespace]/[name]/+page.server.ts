@@ -1,7 +1,7 @@
 import type { PageServerLoad } from './$types';
-import { dev } from '$app/environment';
-import { getNamespacedResource, getCurrentClusterName } from '$lib/kubeUtil';
-import { REPORT_TYPES } from '$lib/reportTypes';
+import { dev } from '$app/env';
+import { getNamespacedResource, getCurrentClusterName } from '#lib/kubeUtil.ts';
+import { REPORT_TYPES } from '#lib/reportTypes.ts';
 import { error } from '@sveltejs/kit';
 
 export const csr = dev;

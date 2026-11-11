@@ -3,6 +3,10 @@
 	"private": true,
 	"version": "0.0.1",
 	"type": "module",
+	"imports": {
+		"#lib": "./src/lib/index.ts",
+		"#lib/*": "./src/lib/*"
+	},
 	"scripts": {
 		"dev": "vite dev",
 		"build": "vite build",
@@ -19,8 +23,8 @@
 	"devDependencies": {
 		"@eslint/compat": "^2.0.5",
 		"@eslint/js": "^10.0.1",
-		"@sveltejs/adapter-node": "^5.5.4",
-		"@sveltejs/kit": "^2.57.0",
+		"@sveltejs/adapter-node": "^6.0.2",
+		"@sveltejs/kit": "^3.2.0",
 		"@sveltejs/vite-plugin-svelte": "^7.0.0",
 		"@testing-library/jest-dom": "^6.9.1",
 		"@testing-library/svelte": "^5.3.1",
@@ -38,18 +42,18 @@
 		"svelte": "^5.55.2",
 		"svelte-check": "^4.4.6",
 		"tailwindcss": "^4.2.2",
-		"typescript": "^5.9.3",
+		"typescript": "^6.0.3",
 		"typescript-eslint": "^8.58.1",
-		"vite": "^8.0.8",
-		"vitest": "^4.1.4"
+		"vite": "^8.3.8",
+		"vitest": "^4.1.11"
 	},
 	"dependencies": {
 		"@kubernetes/client-node": "^1.4.0",
 		"@types/js-yaml": "^4.0.9",
-		"js-yaml": "^4.1.1",
+		"js-yaml": "^4.3.2",
 		"redis": "^5.11.0"
 	},
 	"overrides": {
-		"cookie": "^0.7.2"
+		"minimatch": "^11.0.8"
 	}
 }

@@ -1,12 +1,12 @@
 import { describe, it, expect, vi, beforeEach } from 'vitest';
 
 // Mock kubeUtil before importing the module under test
-vi.mock('$lib/kubeUtil', () => ({
+vi.mock('#lib/kubeUtil.ts', () => ({
 	loadReports: vi.fn(),
 	getCurrentClusterName: vi.fn().mockReturnValue('test-cluster')
 }));
 
-import { loadReports } from '$lib/kubeUtil';
+import { loadReports } from '#lib/kubeUtil.ts';
 
 // We test the aggregation logic by importing and calling load() directly
 // Since SvelteKit page server loads are just functions, we can test them

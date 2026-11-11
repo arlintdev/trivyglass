@@ -6,7 +6,7 @@
 	import Vulnerabilities from './Vulnerabilities.svelte';
 	import SBOM from './SBOM.svelte';
 	import DownloadReport from './DownloadReport.svelte';
-	import { REPORT_TYPES, slugFromCrdPlural } from '$lib/reportTypes';
+	import { REPORT_TYPES, slugFromCrdPlural } from '#lib/reportTypes.ts';
 
 	const { data } = $props();
 

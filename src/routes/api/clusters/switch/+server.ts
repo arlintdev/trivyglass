@@ -1,6 +1,6 @@
 import { json } from '@sveltejs/kit';
-import { switchCluster } from '$lib/kubeUtil';
-import { handleConnectionError } from '$lib/errorHandler';
+import { switchCluster } from '#lib/kubeUtil.ts';
+import { handleConnectionError } from '#lib/errorHandler.ts';
 
 export async function POST({ request }: { request: Request }) {
 	try {

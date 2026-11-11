@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { page } from '$app/stores';
+	import { page } from '$app/state';
 	import { beforeNavigate, afterNavigate } from '$app/navigation';
 	import '../app.css';
 	import NavBar from '../components/NavBar.svelte';
@@ -17,7 +17,7 @@
 
 	afterNavigate(() => {
 		loading = false;
-		activeUrl = $page.url.pathname;
+		activeUrl = page.url.pathname;
 	});
 
 	let { children } = $props();

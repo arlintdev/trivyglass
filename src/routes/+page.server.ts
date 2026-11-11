@@ -1,6 +1,6 @@
 import type { PageServerLoad } from './$types';
-import { loadReports, getCurrentClusterName } from '$lib/kubeUtil';
-import { REPORT_TYPES } from '$lib/reportTypes';
+import { loadReports, getCurrentClusterName } from '#lib/kubeUtil.ts';
+import { REPORT_TYPES } from '#lib/reportTypes.ts';
 
 interface SeverityCounts {
 	critical: number;

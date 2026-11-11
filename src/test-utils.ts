@@ -66,11 +66,11 @@ export function renderComponent<Props extends Record<string, unknown>>(
 	return render(component, { props });
 }
 
-// Mock for $app/stores if needed
-vi.mock('$app/stores', () => {
+// Mock for $app/state if needed
+vi.mock('$app/state', () => {
 	return {
-		page: { subscribe: vi.fn() },
-		navigating: { subscribe: vi.fn() },
-		updated: { subscribe: vi.fn() }
+		page: { url: new URL('http://localhost/') },
+		navigating: { current: null },
+		updated: { current: false }
 	};
 });

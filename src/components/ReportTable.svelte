@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { toastStore } from '$lib/stores/toastStore';
+	import { toastStore } from '#lib/stores/toastStore.ts';
 	import { goto } from '$app/navigation';
-	import { page } from '$app/stores';
+	import { page } from '$app/state';
 	import { SvelteSet } from 'svelte/reactivity';
 
 	type TagType = 'critical' | 'high' | 'medium' | 'low' | 'pass' | 'fail' | 'unknown' | 'info';
@@ -96,7 +96,7 @@
 				throw new Error('Failed to refresh some report types');
 			}
 			toastStore.addToast(`Successfully refreshed ${reportType} data`, 'success');
-			goto($page.url.pathname, { invalidateAll: true });
+			goto(page.url.pathname, { invalidateAll: true });
 		} catch (error) {
 			console.error('Error refreshing reports:', error);
 			toastStore.addToast(

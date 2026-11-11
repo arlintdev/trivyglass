@@ -2,17 +2,12 @@ import { describe, it, expect, beforeEach, vi } from 'vitest';
 import { render, screen } from '@testing-library/svelte';
 import Page from './+page.svelte';
 
-// Mock $app/stores
-vi.mock('$app/stores', () => {
+// Mock $app/state
+vi.mock('$app/state', () => {
 	return {
-		page: {
-			subscribe: vi.fn((callback) => {
-				callback({ url: { pathname: '/' } });
-				return () => {};
-			})
-		},
-		navigating: { subscribe: vi.fn() },
-		updated: { subscribe: vi.fn() }
+		page: { url: new URL('http://localhost/') },
+		navigating: { current: null },
+		updated: { current: false }
 	};
 });
 

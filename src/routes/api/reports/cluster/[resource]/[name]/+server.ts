@@ -1,6 +1,6 @@
 import { json } from '@sveltejs/kit';
-import { getClusterResource } from '$lib/kubeUtil';
-import { handleConnectionError } from '$lib/errorHandler';
+import { getClusterResource } from '#lib/kubeUtil.ts';
+import { handleConnectionError } from '#lib/errorHandler.ts';
 
 export async function GET({ params }: { params: { resource: string; name: string } }) {
 	try {

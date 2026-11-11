@@ -1,6 +1,6 @@
 import { json } from '@sveltejs/kit';
-import { invalidateCache } from '$lib/kubeUtil';
-import { handleConnectionError } from '$lib/errorHandler';
+import { invalidateCache } from '#lib/kubeUtil.ts';
+import { handleConnectionError } from '#lib/errorHandler.ts';
 
 export async function POST({ params }: { params: { resource: string } }) {
 	try {

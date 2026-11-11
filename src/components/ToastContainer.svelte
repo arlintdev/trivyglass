@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { toastStore, type Toast } from '$lib/stores/toastStore';
+	import { toastStore, type Toast } from '#lib/stores/toastStore.ts';
 
 	let toasts: Toast[] = $state([]);
 

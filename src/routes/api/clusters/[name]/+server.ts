@@ -1,6 +1,6 @@
 import { json } from '@sveltejs/kit';
-import { deleteCluster } from '$lib/kubeUtil';
-import { handleConnectionError } from '$lib/errorHandler';
+import { deleteCluster } from '#lib/kubeUtil.ts';
+import { handleConnectionError } from '#lib/errorHandler.ts';
 
 export async function DELETE({ params }: { params: { name: string } }) {
 	try {

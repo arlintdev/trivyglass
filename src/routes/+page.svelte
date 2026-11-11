@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { REPORT_TYPES } from '$lib/reportTypes';
+	import { REPORT_TYPES } from '#lib/reportTypes.ts';
 
 	interface VulnerableWorkload {
 		name: string;

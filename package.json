@@ -54,7 +54,7 @@
 		"redis": "^5.11.0"
 	},
 	"overrides": {
-		"minimatch": "^11.0.8",
+		"minimatch": "^11.0.10",
 		"ws": "^8.23.0"
 	}
 }
